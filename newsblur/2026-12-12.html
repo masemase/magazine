@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>A Tip Top Magazine — 2026-12-12</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root { --paper:#f4efe8; --ink:#111; --muted:rgba(0,0,0,.65); }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font-family:Inter, system-ui, sans-serif; }
+a { color:inherit; }
+.cover { padding:5rem 4rem 3rem; border-bottom:1px solid rgba(0,0,0,.08); background:linear-gradient(180deg,#fbf6ef 0%, #f4efe8 100%); }
+.eyebrow { display:flex; gap:1rem; flex-wrap:wrap; margin-bottom:1rem; }
+.pill { border:2px solid rgba(0,0,0,.18); border-radius:999px; padding:.45rem .8rem; font-size:1rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase; }
+.cover h1 { font-family:Fraunces, serif; font-size:clamp(4rem,9vw,8rem); line-height:.92; margin:0 0 1rem; letter-spacing:-.045em; max-width:10ch; }
+.cover .deck { font-size:clamp(1.35rem,2.5vw,2.1rem); line-height:1.35; max-width:60rem; margin:0 0 2rem; color:var(--muted); }
+.cover-grid { display:grid; grid-template-columns:2fr 1fr; gap:2rem; align-items:start; }
+.cover .date { font-size:1.15rem; font-weight:700; text-transform:uppercase; letter-spacing:.08em; }
+.statbox { border-left:4px solid #111; padding-left:1rem; }
+.statbox .big { font-family:Fraunces, serif; font-size:clamp(2.5rem,4vw,4rem); line-height:.9; }
+.statbox .small { font-size:1.05rem; text-transform:uppercase; letter-spacing:.08em; font-weight:800; opacity:.75; }
+.bestrail { margin-top:1.5rem; padding-top:1.2rem; border-top:1px solid rgba(0,0,0,.12); }
+.bestrail h3 { margin:0 0 1rem; font-size:1rem; letter-spacing:.12em; text-transform:uppercase; }
+.bestrail ul { list-style:none; padding:0; margin:0; display:grid; gap:1rem; }
+.bestrail li { display:grid; grid-template-columns:auto 1fr; gap:.9rem; align-items:start; }
+.best-num { font-family:Fraunces, serif; font-size:2rem; line-height:.9; }
+.best-title { font-size:1.1rem; font-weight:800; line-height:1.25; }
+.best-tag { font-size:.95rem; text-transform:uppercase; letter-spacing:.08em; opacity:.7; margin-top:.2rem; }
+.spread { min-height:100vh; display:grid; grid-template-columns:minmax(120px,220px) 1fr; gap:2rem; padding:4rem; background:var(--bg); color:var(--fg); border-top:1px solid rgba(0,0,0,.08); position:relative; overflow:hidden; }
+.spread::after { content:''; position:absolute; inset:auto -10% -20% auto; width:40vw; height:40vw; border-radius:50%; background:rgba(255,255,255,.06); filter:blur(10px); pointer-events:none; }
+.num { font-family:Fraunces, serif; font-size:clamp(5rem,14vw,12rem); line-height:.82; opacity:.92; letter-spacing:-.05em; }
+.content { max-width:58rem; align-self:center; position:relative; z-index:1; }
+.kicker { font-size:1.05rem; font-weight:800; text-transform:uppercase; letter-spacing:.14em; margin-bottom:1rem; opacity:.82; }
+.stamp { display:inline-block; transform:rotate(-4deg); margin-bottom:1rem; border:3px solid currentColor; padding:.35rem .7rem; font-size:1rem; font-weight:900; letter-spacing:.12em; text-transform:uppercase; }
+.content h2 { font-family:Fraunces, serif; font-size:clamp(2.8rem,5.4vw,5.8rem); line-height:.94; margin:.2rem 0 1.2rem; letter-spacing:-.035em; max-width:13ch; }
+.matter, .for-brandon, .excerpt { font-size:clamp(1.2rem,2.1vw,1.9rem); line-height:1.5; margin:0 0 1rem; max-width:44rem; }
+.meta { font-size:1.02rem; font-weight:800; text-transform:uppercase; letter-spacing:.12em; margin-top:1.6rem; opacity:.75; }
+.link { display:inline-block; margin-top:1rem; font-size:1.2rem; font-weight:800; text-decoration:none; border-bottom:3px solid currentColor; padding-bottom:.15rem; }
+.applies { display:inline-block; margin:0 0 1rem; padding:.5rem .8rem; border:2px solid currentColor; border-radius:999px; font-size:1rem; font-weight:900; text-transform:uppercase; letter-spacing:.08em; }
+.footer { padding:3rem 4rem 5rem; font-size:1.1rem; color:var(--muted); }
+@media (max-width: 900px) { .cover-grid { grid-template-columns:1fr; } .spread { grid-template-columns:1fr; } .num { font-size:5rem; } .cover, .spread, .footer { padding:2rem 1.25rem; } }
+</style>
+</head>
+<body>
+  <header class="cover">
+    <div class="eyebrow">
+      <div class="pill">A Tip Top Magazine</div>
+      <div class="pill">10 curated stories</div>
+      <div class="pill">4 directly useful</div>
+    </div>
+    <div class="cover-grid">
+      <div>
+        <div class="date">2026-12-12</div>
+        <h1>A Tip Top Magazine</h1>
+        <p class="deck">A Tip Top, re-cut as a morning magazine: fresher links, fewer stale repeats, and a stronger bias toward Apple, creative gear, useful consumer tech, culture, and stories with some human texture.</p>
+      </div>
+      <div>
+        <div class="statbox">
+          <div class="small">Editor’s framing</div>
+          <div class="big">Fresh over padded.</div>
+        </div>
+        <div class="bestrail">
+          <h3>Best 3 for Brandon</h3>
+          <ul><li><span class="best-num">01</span><div><div class="best-title">Nikon Japan Warns of a Z70 Shortage</div><div class="best-tag">Creative gear</div></div></li><li><span class="best-num">02</span><div><div class="best-title">Photographer Captures Stunning 4K Timelapse of French Polynesia’s Night Skies</div><div class="best-tag">Creative gear</div></div></li><li><span class="best-num">03</span><div><div class="best-title">Have Your AI Agent Call My AI Agent</div><div class="best-tag">Privacy</div></div></li></ul>
+        </div>
+      </div>
+    </div>
+  </header>
+  
+    <section class="spread theme-hero" style="--bg:#f7f1e8;--fg:#111111;">
+      <div class="num">01</div>
+      <div class="content">
+        <div class="stamp">EDITOR'S PICK</div>
+        <div class="kicker">Creative gear</div>
+        <h2>Nikon Japan Warns of a Z70 Shortage</h2>
+        <div class="applies">Directly useful for Brandon</div>
+        <p class="matter">Creative gear stories tend to age better than hype posts because they point to things you might actually want to use.</p>
+        <p class="for-brandon"><strong>Why this fits you:</strong> Direct fit for you if it helps separate genuinely interesting gear from disposable launch noise.</p>
+        <p class="excerpt">The Nikon Z70 is a great camera. Photographers appear to agree, prompting Nikon to warn Japanese customers that they might not receive Z70 preorders on time. [ Read More ]</p>
+        <div class="meta">petapixel.com · Jeremy Gray</div>
+        <a class="link" href="https://petapixel.com/2026/12/11/nikon-japan-warns-of-a-z70-shortage/">Read the story</a>
+      </div>
+    </section>
+    
+
+    <section class="spread theme-midnight" style="--bg:#10131a;--fg:#f6f2eb;">
+      <div class="num">02</div>
+      <div class="content">
+        
+        <div class="kicker">Creative gear</div>
+        <h2>Photographer Captures Stunning 4K Timelapse of French Polynesia’s Night Skies</h2>
+        <div class="applies">Directly useful for Brandon</div>
+        <p class="matter">Creative gear stories tend to age better than hype posts because they point to things you might actually want to use.</p>
+        <p class="for-brandon"><strong>Why this fits you:</strong> Direct fit for you if it helps separate genuinely interesting gear from disposable launch noise.</p>
+        <p class="excerpt">Photographer Gavin Heffernan has created a spectacular 4K timelapse film of Mo’orea, a volcanic island in French Polynesia, capturing everything from dramatic tropical storms and turquoise lagoons to the stars of the Southern Hemisphere. [ Read More ]</p>
+        <div class="meta">petapixel.com · Matt Growcoot</div>
+        <a class="link" href="https://petapixel.com/2026/12/11/photographer-captures-stunning-4k-timelapse-of-french-polynesias-night-skies/">Read the story</a>
+      </div>
+    </section>
+    
+
+    <section class="spread theme-rose" style="--bg:#f8d7dd;--fg:#2a1016;">
+      <div class="num">03</div>
+      <div class="content">
+        
+        <div class="kicker">Privacy</div>
+        <h2>Have Your AI Agent Call My AI Agent</h2>
+        <div class="applies">Directly useful for Brandon</div>
+        <p class="matter">Apple-adjacent news with a real-world angle, which is usually a strong fit for your morning read.</p>
+        <p class="for-brandon"><strong>Why this fits you:</strong> Direct fit for you: practical Apple ecosystem story rather than generic gadget sludge.</p>
+        <p class="excerpt">The other day, a friend was in town and we were set to get dinner. When time came to pick the place, we both naturally turned to our AI agents to come up with some recommendations. Interestingly enough, the lists our agents came back with had a couple…</p>
+        <div class="meta">spyglass.org · M.G. Siegler</div>
+        <a class="link" href="https://spyglass.org/have-your-ai-agent-call-my-agent/">Read the story</a>
+      </div>
+    </section>
+    
+
+    <section class="spread theme-terminal" style="--bg:#0f1a12;--fg:#c9ffd6;">
+      <div class="num">04</div>
+      <div class="content">
+        
+        <div class="kicker">Apple/tech</div>
+        <h2>🔗 You might be able to get an iPhone Duo for the holidays after all | TechCrunch</h2>
+        <div class="applies">Directly useful for Brandon</div>
+        <p class="matter">Apple-adjacent news with a real-world angle, which is usually a strong fit for your morning read.</p>
+        <p class="for-brandon"><strong>Why this fits you:</strong> Direct fit for you: practical Apple ecosystem story rather than generic gadget sludge.</p>
+        <p class="excerpt">You might be able to get an iPhone Duo for the holidays after all | TechCrunch It seems the early adopters all have their iPhone Duo in hand now and I’m seeing loads of stock locally now. I’m yet to see a single one in public so far so it’ll be interesting to…</p>
+        <div class="meta">ljpuk.net · </div>
+        <a class="link" href="https://ljpuk.net/posts/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all-techcrunch">Read the story</a>
+      </div>
+    </section>
+    
+
+    <section class="spread theme-academic" style="--bg:#f4efe6;--fg:#1f1a16;">
+      <div class="num">05</div>
+      <div class="content">
+        
+        <div class="kicker">Interesting</div>
+        <h2>A First Look China Lucky’s Brand-New Chromogenic Black-and-White Film</h2>
+        
+        <p class="matter">One of the more interesting stories in the folder today, filtered to favor freshness and actual signal.</p>
+        <p class="for-brandon"><strong>Why this fits you:</strong> Fits your taste better than generic shopping, stale reposts, or filler links.</p>
+        <p class="excerpt">China Lucky Film is back with another new film, and it looks great. The film, Mono400, is a black-and-white negative chromogenic film, joining only one other film like it on the current market. [ Read More ]</p>
+        <div class="meta">petapixel.com · Jeremy Gray</div>
+        <a class="link" href="https://petapixel.com/2026/12/11/a-first-look-china-luckys-brand-new-chromogenic-black-and-white-film/">Read the story</a>
+      </div>
+    </section>
+    
+
+    <section class="spread theme-signal" style="--bg:#dbe9ff;--fg:#0d1b2a;">
+      <div class="num">06</div>
+      <div class="content">
+        
+        <div class="kicker">Interesting</div>
+        <h2>5 frames from Hungaroring</h2>
+        
+        <p class="matter">One of the more interesting stories in the folder today, filtered to favor freshness and actual signal.</p>
+        <p class="for-brandon"><strong>Why this fits you:</strong> Fits your taste better than generic shopping, stale reposts, or filler links.</p>
+        <p class="excerpt">It all started on a whim. The idea of attending the races was brought to our attention just the day before the FIA F4 CEZ and Hungarian National Circuit Racing Championship event. After the usual brief hesitation on my part, we decided to head out to…</p>
+        <div class="meta">35mmc.com · Zoltan Andras Kovacs</div>
+        <a class="link" href="https://www.35mmc.com/12/12/2026/5-frames-from-hungaroring/">Read the story</a>
+      </div>
+    </section>
+    
+
+    <section class="spread theme-amber" style="--bg:#fff1cc;--fg:#2b2112;">
+      <div class="num">07</div>
+      <div class="content">
+        
+        <div class="kicker">Interesting</div>
+        <h2>Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</h2>
+        
+        <p class="matter">One of the more interesting stories in the folder today, filtered to favor freshness and actual signal.</p>
+        <p class="for-brandon"><strong>Why this fits you:</strong> Fits your taste better than generic shopping, stale reposts, or filler links.</p>
+        <p class="excerpt">Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin…</p>
+        <div class="meta">simonwillison.net · </div>
+        <a class="link" href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/">Read the story</a>
+      </div>
+    </section>
+    
+
+    <section class="spread theme-mint" style="--bg:#dff7ec;--fg:#0f241a;">
+      <div class="num">08</div>
+      <div class="content">
+        
+        <div class="kicker">Interesting</div>
+        <h2>Voyager 1 speaks again, thanks to an ancient bug fix ↦</h2>
+        
+        <p class="matter">One of the more interesting stories in the folder today, filtered to favor freshness and actual signal.</p>
+        <p class="for-brandon"><strong>Why this fits you:</strong> Fits your taste better than generic shopping, stale reposts, or filler links.</p>
+        <p class="excerpt">NASA : On Dec. 8, NASA’s Voyager 1 resumed sending engineering data to Earth. The spacecraft had unexpectedly stopped transmitting data on Nov. 14 but continued to send what’s called a carrier signal, the radio signal that normally carries science and…</p>
+        <div class="meta">sixcolors.com · Jason Snell</div>
+        <a class="link" href="https://sixcolors.com/link/2026/12/voyager-1-speaks-again-thanks-to-an-ancient-bug-fix/">Read the story</a>
+      </div>
+    </section>
+    
+
+    <section class="spread theme-plum" style="--bg:#2d1836;--fg:#f6eefe;">
+      <div class="num">09</div>
+      <div class="content">
+        
+        <div class="kicker">Interesting</div>
+        <h2>Short Talk on the Sensation of Aeroplane Takeoff</h2>
+        
+        <p class="matter">One of the more interesting stories in the folder today, filtered to favor freshness and actual signal.</p>
+        <p class="for-brandon"><strong>Why this fits you:</strong> Fits your taste better than generic shopping, stale reposts, or filler links.</p>
+        <p class="excerpt">Ok, to close out our time here together this week, this is a delightful little speech by literature prize-winner Anne Carson at the Nobel Prize banquet yesterday: She divided the crowd in two and led everyone in the recitation of an “interactive poem” called…</p>
+        <div class="meta">kottke.org · Jason Kottke</div>
+        <a class="link" href="https://kottke.org/26/12/short-talk-on-the-sensation-of-aeroplane-takeoff">Read the story</a>
+      </div>
+    </section>
+    
+
+    <section class="spread theme-bigstat" style="--bg:#ece7ff;--fg:#1b1331;">
+      <div class="num">10</div>
+      <div class="content">
+        
+        <div class="kicker">Interesting</div>
+        <h2>Ok, let’s do the “How much RAM your first computer had...</h2>
+        
+        <p class="matter">One of the more interesting stories in the folder today, filtered to favor freshness and actual signal.</p>
+        <p class="for-brandon"><strong>Why this fits you:</strong> Fits your taste better than generic shopping, stale reposts, or filler links.</p>
+        <p class="excerpt">Ok, let’s do the “How much RAM your first computer had tells me your age” meme going around. Options for the initial version of the question started at 512 MB. 😂 (The first two computers in our households had 16 and 128 KB of RAM.)</p>
+        <div class="meta">kottke.org · Jason Kottke</div>
+        <a class="link" href="https://kottke.org/26/12/0050152-how-much-ram-your-first-c">Read the story</a>
+      </div>
+    </section>
+    
+  <footer class="footer">Generated from your NewsBlur “A Tip Top” folder and curated to favor freshness, signal, Apple-adjacent news, creative gear, useful consumer tech, culture, and stories with a little human texture.</footer>
+</body>
+</html>
